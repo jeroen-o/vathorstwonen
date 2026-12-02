@@ -253,6 +253,7 @@ a{color:inherit;text-decoration:none}
   padding-left:24px;
   border-left:1px solid rgba(255,255,255,0.18);
 }
+.trust-inner--duo{grid-template-columns:repeat(2,1fr)}
 .trust-item:first-child{border-left:none;padding-left:0}
 .trust-num{
   font-family:'Instrument Serif',serif;
