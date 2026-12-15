@@ -47,8 +47,8 @@ if (aanvraag) {
     const tekst = regels.join('\n');
 
     if (kanaal === 'mail') {
-      window.location.href = 'mailto:info@vathorstmakelaars.nl?subject=' +
-        encodeURIComponent('Aanvraag verkoopadvies') + '&body=' + encodeURIComponent(tekst);
+      window.open('mailto:info@vathorstmakelaars.nl?subject=' +
+        encodeURIComponent('Aanvraag verkoopadvies') + '&body=' + encodeURIComponent(tekst), '_blank');
     } else {
       window.open('https://wa.me/31634389384?text=' + encodeURIComponent(tekst), '_blank', 'noopener');
     }
