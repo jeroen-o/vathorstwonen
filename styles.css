@@ -577,7 +577,7 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
 .partner-card{display:flex;flex-direction:column;align-items:center}
 .partner-logo{height:72px;width:100%;display:flex;align-items:center;justify-content:center;margin-bottom:18px}
 .partner-logo svg{height:64px;width:auto;max-width:100%}
-.partner-logo img{width:100%;max-width:200px;height:auto}
+.partner-logo img{width:auto;height:auto;max-width:100%;max-height:68px}
 .partner-card h4{min-height:2.7em;display:flex;align-items:center;justify-content:center}
 .partner-card p{flex:1}
 .partner-card h4{font-size:17px;font-weight:700;color:var(--navy);margin-bottom:6px;letter-spacing:-.01em}
