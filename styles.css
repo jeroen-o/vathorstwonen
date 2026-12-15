@@ -574,8 +574,12 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
   padding:30px;text-align:center;transition:all .3s ease;
 }
 .partner-card:hover{border-color:transparent;box-shadow:var(--shadow-md);transform:translateY(-4px)}
-.partner-logo{height:64px;display:flex;align-items:center;justify-content:center;margin-bottom:18px}
-.partner-logo svg{max-height:56px;max-width:100%}
+.partner-card{display:flex;flex-direction:column;align-items:center}
+.partner-logo{height:72px;width:100%;display:flex;align-items:center;justify-content:center;margin-bottom:18px}
+.partner-logo svg{height:64px;width:auto;max-width:100%}
+.partner-logo img{width:100%;max-width:200px;height:auto}
+.partner-card h4{min-height:2.7em;display:flex;align-items:center;justify-content:center}
+.partner-card p{flex:1}
 .partner-card h4{font-size:17px;font-weight:700;color:var(--navy);margin-bottom:6px;letter-spacing:-.01em}
 .partner-card p{font-size:14px;color:var(--grey-600);margin-bottom:18px;line-height:1.5}
 .partner-link{display:inline-flex;align-items:center;gap:6px;color:var(--magenta);font-weight:700;font-size:13px}
@@ -704,3 +708,6 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
   .nav-toggle{min-width:44px;min-height:44px}
 }
 picture{display:contents}
+@media (max-width:560px){
+  .partner-card h4{min-height:0}
+}
