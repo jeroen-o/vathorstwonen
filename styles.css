@@ -693,3 +693,14 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
 @media (max-width:560px){
   .footer-logo img{height:56px}
 }
+
+/* Tikdoelen op aanraakschermen */
+@media (max-width:960px){
+  .footer li{margin-bottom:2px}
+  .footer li a{display:inline-block;padding:10px 0}
+  .footer-bottom-links a{display:inline-block;padding:10px 0}
+  .contact-block a{padding:8px 0}
+  .partner-link{padding:10px 0}
+  .nav-toggle{min-width:44px;min-height:44px}
+}
+picture{display:contents}

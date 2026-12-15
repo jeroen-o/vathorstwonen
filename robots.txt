@@ -1,10 +1,6 @@
 # Vathorst Wonen Makelaars — robots.txt
 User-agent: *
 Allow: /
-Disallow: /admin/
-Disallow: /login/
-Disallow: /*?*sort=
-Disallow: /*?*filter=
 
 # Belangrijkste AI-crawlers expliciet toegestaan (GEO)
 User-agent: GPTBot
