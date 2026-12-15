@@ -589,7 +589,7 @@
         </ol>
       </div>
       <div class="cta-block-actions">
-        <a href="#contact" class="btn btn-primary">
+        <a href="#aanvragen" class="btn btn-primary">
           Verkoopadvies aanvragen
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
         </a>
@@ -598,6 +598,57 @@
           033 207 60 30
         </a>
       </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== AANVRAAGFORMULIER ========== -->
+<section class="aanvraag" id="aanvragen">
+  <div class="container">
+    <div class="aanvraag-card">
+      <div class="aanvraag-head">
+        <span class="eyebrow">Aanvragen</span>
+        <h2 class="section-title">Vraag je <span class="accent">verkoopadvies</span> aan</h2>
+        <p>Vul je gegevens in en kies hoe je de aanvraag verstuurt. Je bericht staat dan al voor je klaar in WhatsApp of in je mailprogramma.</p>
+      </div>
+      <form class="aanvraag-form" id="aanvraagForm" novalidate>
+        <div class="form-row">
+          <div class="form-field form-field--wide">
+            <label for="fStraat">Straat en huisnummer</label>
+            <input type="text" id="fStraat" name="straat" autocomplete="address-line1" required>
+          </div>
+          <div class="form-field">
+            <label for="fPostcode">Postcode</label>
+            <input type="text" id="fPostcode" name="postcode" autocomplete="postal-code" inputmode="text" maxlength="7" placeholder="1234 AB" required>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-field">
+            <label for="fNaam">Naam</label>
+            <input type="text" id="fNaam" name="naam" autocomplete="name" required>
+          </div>
+          <div class="form-field">
+            <label for="fTel">Telefoonnummer</label>
+            <input type="tel" id="fTel" name="telefoon" autocomplete="tel" inputmode="tel" required>
+          </div>
+        </div>
+        <div class="form-field">
+          <label for="fBericht">Toelichting <span class="optional">(optioneel)</span></label>
+          <textarea id="fBericht" name="bericht" rows="3" placeholder="Bijvoorbeeld: wanneer je wilt verkopen, of wanneer je het best bereikbaar bent"></textarea>
+        </div>
+        <p class="form-error" id="aanvraagFout" role="alert" hidden>Vul je adres, postcode, naam en telefoonnummer in.</p>
+        <div class="form-actions">
+          <button type="submit" class="btn btn-primary" data-kanaal="whatsapp">
+            Verstuur via WhatsApp
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+          </button>
+          <button type="submit" class="btn btn-dark" data-kanaal="mail">
+            Verstuur via e-mail
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+          </button>
+        </div>
+        <p class="form-note">Je gegevens worden niet op deze website opgeslagen. Ze gaan pas naar Michel als je het bericht zelf verstuurt.</p>
+      </form>
     </div>
   </div>
 </section>
