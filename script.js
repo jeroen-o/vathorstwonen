@@ -50,7 +50,7 @@ if (aanvraag) {
       window.location.href = 'mailto:info@vathorstmakelaars.nl?subject=' +
         encodeURIComponent('Aanvraag verkoopadvies') + '&body=' + encodeURIComponent(tekst);
     } else {
-      window.open('https://wa.me/31634389384?text=' + encodeURIComponent(tekst), '_blank', 'noopener');
+      window.open('https://wa.me/31651985612?text=' + encodeURIComponent(tekst), '_blank', 'noopener');
     }
   });
 }
