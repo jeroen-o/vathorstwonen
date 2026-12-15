@@ -22,4 +22,4 @@ Allow: /
 User-agent: anthropic-ai
 Allow: /
 
-Sitemap: https://www.vathorstwonen.nl/sitemap.xml
+Sitemap: https://www.vathorstmakelaars.nl/sitemap.xml
