@@ -568,7 +568,8 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
 
 /* ========== PARTNERS ========== */
 .partners{padding:90px 0;background:#fff}
-.partners-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+.partners-grid{display:flex;flex-wrap:wrap;justify-content:center;gap:20px}
+.partners-grid .partner-card{flex:1 1 200px;max-width:300px;padding:28px 20px}
 .partner-card{
   background:#fff;border:1px solid var(--grey-200);border-radius:var(--radius);
   padding:30px;text-align:center;transition:all .3s ease;
@@ -637,7 +638,6 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
   .verkocht-inner{grid-template-columns:1fr;gap:40px}
   .why-grid{grid-template-columns:1fr;gap:16px}
   .funda-grid{grid-template-columns:1fr}
-  .partners-grid{grid-template-columns:repeat(2,1fr)}
   .contact-inner{grid-template-columns:1fr;gap:24px}
   .footer-grid{grid-template-columns:1fr 1fr;gap:32px}
   .footer-brand{grid-column:span 2}
@@ -656,7 +656,7 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
   .nav .logo img{height:44px}
   .funda-card{padding:32px 24px;min-height:280px}
   .funda-card h3{font-size:26px}
-  .partners-grid{grid-template-columns:1fr}
+  .partners-grid .partner-card{flex-basis:100%;max-width:none}
   .contact-inner{grid-template-columns:1fr}
   .footer-grid{grid-template-columns:1fr}
   .footer-brand{grid-column:span 1}
