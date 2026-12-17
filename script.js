@@ -27,7 +27,7 @@ if (aanvraag) {
     const waarde = (naam) => veld(naam).value.trim();
     const fout = document.getElementById('aanvraagFout');
     let eersteLeeg = null;
-    ['straat', 'postcode', 'naam', 'telefoon'].forEach((naam) => {
+    ['naam', 'telefoon'].forEach((naam) => {
       const leeg = !waarde(naam);
       veld(naam).classList.toggle('is-invalid', leeg);
       veld(naam).setAttribute('aria-invalid', String(leeg));
@@ -36,19 +36,22 @@ if (aanvraag) {
     fout.hidden = !eersteLeeg;
     if (eersteLeeg) { eersteLeeg.focus(); return; }
 
+    const soort = aanvraag.elements.soort.value;
+    const adres = [waarde('straat'), waarde('postcode').toUpperCase()].filter(Boolean).join(', ');
     const regels = [
-      'Ik wil graag een vrijblijvend verkoopadvies aanvragen.',
+      'Ik wil graag een vrijblijvend adviesgesprek aanvragen.',
       '',
-      'Adres: ' + waarde('straat') + ', ' + waarde('postcode').toUpperCase(),
+      'Onderwerp: ' + soort,
       'Naam: ' + waarde('naam'),
       'Telefoon: ' + waarde('telefoon'),
     ];
+    if (adres) regels.push('Adres huidige woning: ' + adres);
     if (waarde('bericht')) regels.push('', 'Toelichting: ' + waarde('bericht'));
     const tekst = regels.join('\n');
 
     if (kanaal === 'mail') {
       window.open('mailto:info@vathorstmakelaars.nl?subject=' +
-        encodeURIComponent('Aanvraag verkoopadvies') + '&body=' + encodeURIComponent(tekst), '_blank');
+        encodeURIComponent('Aanvraag adviesgesprek: ' + soort) + '&body=' + encodeURIComponent(tekst), '_blank');
     } else {
       window.open('https://wa.me/31634389384?text=' + encodeURIComponent(tekst), '_blank', 'noopener');
     }

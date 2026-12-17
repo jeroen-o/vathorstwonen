@@ -756,3 +756,17 @@ picture{display:contents}
 .legal h2[id]{scroll-margin-top:100px}
 .hero-photo-wrap{max-width:460px;width:100%;justify-self:center}
 .about-photo-wrap{max-width:440px;width:100%;justify-self:center}
+.services-grid{grid-template-columns:repeat(4,1fr)}
+@media (max-width:1100px){.services-grid{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:640px){.services-grid{grid-template-columns:1fr}}
+.text-link{color:var(--magenta);font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.form-label{display:block;font-weight:700;color:var(--navy);font-size:15px;margin-bottom:8px}
+.form-choice{display:flex;flex-wrap:wrap;gap:10px}
+.form-choice label{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:8px 16px;border:1.5px solid #dfe2ee;border-radius:999px;background:#fff;font-weight:600;font-size:15px;color:var(--navy);cursor:pointer}
+.form-choice input{accent-color:var(--magenta);width:18px;height:18px;margin:0}
+.form-choice label:has(input:checked){border-color:var(--magenta);background:rgba(236,0,140,.06)}
+.prose-block h2{margin:48px 0 16px;font-size:clamp(26px,3vw,34px)}
+.prose-block h2:first-child{margin-top:0}
+.prose-cta{margin-top:48px;padding:32px;border-radius:24px;background:var(--grey-50,#f6f7fb);text-align:center}
+.prose-cta h3{font-size:24px;color:var(--navy);margin-bottom:20px}
+.prose-cta .about-cta{justify-content:center}
