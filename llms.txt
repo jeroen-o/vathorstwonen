@@ -19,5 +19,5 @@
 ## Pagina's
 - [Home](https://vathorstmakelaars.nl/): werkwijze en adviesformulier
 - [Veelgestelde vragen](https://vathorstmakelaars.nl/faq.html): kosten, werkgebied en werkwijze
-- [Diensten](https://vathorstmakelaars.nl/diensten.html): verkoop, aankoop, taxatie en verkoopadvies
+- [Diensten](https://vathorstmakelaars.nl/diensten.html): woning kopen, woning verkopen, taxatie, scheiden en verkoopadvies
 - [Over Michel](https://vathorstmakelaars.nl/over-michel.html): achtergrond en werkwijze van Michel Visser

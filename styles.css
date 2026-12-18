@@ -770,3 +770,10 @@ picture{display:contents}
 .prose-cta{margin-top:48px;padding:32px;border-radius:24px;background:var(--grey-50,#f6f7fb);text-align:center}
 .prose-cta h3{font-size:24px;color:var(--navy);margin-bottom:20px}
 .prose-cta .about-cta{justify-content:center}
+.dienst{padding:80px 0;scroll-margin-top:80px}
+.dienst--grijs,.waardebepaling--grijs{background:var(--grey-50)}
+.dienst .section-title{margin:8px 0 20px}
+.dienst h3{font-size:21px;color:var(--navy);margin:32px 0 10px}
+.dienst .about-cta{margin-top:28px}
+.dienst-quote{margin:28px 0 0;padding:20px 24px;border-left:4px solid var(--magenta);background:#fff;border-radius:0 16px 16px 0;font-size:18px;font-style:italic;color:var(--navy);line-height:1.6}
+#aankoop,#verkoopadvies{scroll-margin-top:80px}

@@ -20,6 +20,11 @@ document.getElementById('year').textContent = new Date().getFullYear();
 // Aanvraagformulier: zet de ingevulde gegevens klaar in WhatsApp of e-mail. Er wordt niets opgeslagen.
 const aanvraag = document.getElementById('aanvraagForm');
 if (aanvraag) {
+  // Onderwerp vooraf kiezen via ?onderwerp=... in de link
+  const gekozen = new URLSearchParams(window.location.search).get('onderwerp');
+  if (gekozen) {
+    Array.from(aanvraag.elements.soort).forEach((r) => { if (r.value === gekozen) r.checked = true; });
+  }
   aanvraag.addEventListener('submit', (e) => {
     e.preventDefault();
     const kanaal = (e.submitter && e.submitter.dataset.kanaal) || 'whatsapp';
