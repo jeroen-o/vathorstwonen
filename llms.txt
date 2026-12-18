@@ -17,6 +17,7 @@
 - Advies over de volgorde: eerst kopen of eerst verkopen
 
 ## Pagina's
-- [Home](https://vathorstmakelaars.nl/): werkwijze, adviesformulier en veelgestelde vragen
+- [Home](https://vathorstmakelaars.nl/): werkwijze en adviesformulier
+- [Veelgestelde vragen](https://vathorstmakelaars.nl/faq.html): kosten, werkgebied en werkwijze
 - [Diensten](https://vathorstmakelaars.nl/diensten.html): verkoop, aankoop, taxatie en verkoopadvies
 - [Over Michel](https://vathorstmakelaars.nl/over-michel.html): achtergrond en werkwijze van Michel Visser
