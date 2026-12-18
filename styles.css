@@ -782,3 +782,7 @@ picture{display:contents}
 .succes-label{display:inline-block;background:var(--magenta);color:#fff;font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;padding:5px 12px;border-radius:999px;margin-bottom:14px}
 .succes-kaart h3{font-size:20px;color:var(--navy);margin-bottom:4px}
 .prose-block .succes-kaart p{font-size:16px;margin:0}
+.succes-lijst{grid-template-columns:repeat(auto-fill,minmax(300px,1fr))}
+.succes-kaart{padding:0 0 22px;overflow:hidden}
+.succes-kaart img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;margin-bottom:18px}
+.succes-kaart .succes-label,.succes-kaart h3,.prose-block .succes-kaart p{margin-left:22px;margin-right:22px}
