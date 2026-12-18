@@ -55,7 +55,7 @@ if (aanvraag) {
     const tekst = regels.join('\n');
 
     if (kanaal === 'mail') {
-      window.open('mailto:info@vathorstmakelaars.nl?subject=' +
+      window.open('mailto:info@vathorstwonen.nl?subject=' +
         encodeURIComponent('Aanvraag adviesgesprek: ' + soort) + '&body=' + encodeURIComponent(tekst), '_blank');
     } else {
       window.open('https://wa.me/31634389384?text=' + encodeURIComponent(tekst), '_blank', 'noopener');
